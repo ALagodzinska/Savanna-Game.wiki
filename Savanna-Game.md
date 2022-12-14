@@ -5,9 +5,9 @@ Welcome to the Savanna-Game wiki!
 Main logic implemented in a game:
 
 * Animals move freely on game field.
-* Each Animal has its own vision range, moves based on that.
-* Lion try to catch an Antelope, Antelope try to run from Lion.
+* Each animal has its own vision range and moves based on that.
+* Lion try to catch an antelope, antelope try to run from Lion.
 * Animals have limited number of moves(health).
-* If Lion eats an Antelope he gets extra moves.
-* When no more moves left Animal dies.
-* When two Animals of the same type are together for 3 consecutive rounds, new Animal of same type is born.
+* If lion eats an antelope he gets extra moves.
+* When no more moves left animal dies.
+* When two animals of the same type are together for 3 consecutive rounds, new animal of same type is born.
